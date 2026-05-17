@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interactive CV</title>
+    <title>CV Interaktif - Rima Aidah</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -11,28 +11,26 @@
 </head>
 <body>
 
-    <div class="background"></div>
-
     <div class="cv-container" id="cv">
 
         <header>
 
-            <div class="profile-section">
+            <div class="profile">
 
-                <div class="image-box">
+                <div class="photo-box">
 
                     <img 
                     id="profileImage"
                     src="https://i.imgur.com/8Km9tLL.png"
-                    alt="Foto Profile">
+                    alt="Profile">
 
                     <input type="file" id="imageInput" accept="image/*">
 
                 </div>
 
-                <div class="profile-info">
+                <div class="profile-text">
 
-                    <h1 contenteditable="true" id="cvTitle">
+                    <h1 contenteditable="true" id="name">
                         Rima Aidah
                     </h1>
 
@@ -40,8 +38,8 @@
                         Informatics Engineering Student
                     </p>
 
-                    <p contenteditable="true" id="contactInfo">
-                        Bandung, Indonesia • +62 831-8049-3760 • rimaaidah028@gmail.com
+                    <p contenteditable="true" id="contact">
+                        Bandung, Indonesia | +62 831-8049-3760 | rimaaidah028@gmail.com
                     </p>
 
                 </div>
@@ -56,6 +54,7 @@
                 <li><a href="#ringkasan">Ringkasan</a></li>
                 <li><a href="#data-diri">Data Diri</a></li>
                 <li><a href="#pengalaman">Pengalaman</a></li>
+                <li><a href="#pendidikan">Pendidikan</a></li>
                 <li><a href="#keterampilan">Keterampilan</a></li>
             </ol>
 
@@ -65,43 +64,29 @@
 
             <section id="ringkasan">
 
-                <h2>✨ Ringkasan</h2>
+                <h2>Ringkasan</h2>
 
-                <div class="card">
-
-                    <p contenteditable="true" id="summary">
-                        Mahasiswa Teknik Informatika yang memiliki minat besar dalam pengembangan web, UI/UX Design, keamanan siber, dan database management.
-                    </p>
-
-                </div>
+                <p contenteditable="true" id="summary">
+                    Mahasiswa aktif Program Studi Teknik Informatika Universitas Bale Bandung dengan minat besar 
+                    pada manajemen basis data, keamanan siber, dan pengembangan perangkat lunak. Berpengalaman 
+                    dalam organisasi akademik serta memiliki kemampuan teknis dalam pemrograman Python, C++, HTML, 
+                    dan tools desain seperti Adobe Creative Suite.
+                </p>
 
             </section>
 
             <section id="data-diri">
 
-                <h2>👩‍💻 Data Diri</h2>
+                <h2>Data Diri</h2>
 
-                <div class="card info-grid" contenteditable="true" id="personalData">
+                <div contenteditable="true" id="personalData">
 
-                    <div>
-                        <span>Nama</span>
-                        <p>Rima Aidah</p>
-                    </div>
-
-                    <div>
-                        <span>Email</span>
-                        <p>rimaaidah028@gmail.com</p>
-                    </div>
-
-                    <div>
-                        <span>Telepon</span>
-                        <p>+62 831-8049-3760</p>
-                    </div>
-
-                    <div>
-                        <span>Alamat</span>
-                        <p>Bandung, Jawa Barat</p>
-                    </div>
+                    <p><strong>Nama Lengkap:</strong> Rima Aidah</p>
+                    <p><strong>Email:</strong> rimaaidah028@gmail.com</p>
+                    <p><strong>Telepon:</strong> +62 831-8049-3760 / +62 888-8229-807</p>
+                    <p><strong>Alamat:</strong> Bandung, Jawa Barat, Indonesia</p>
+                    <p><strong>LinkedIn:</strong> linkedin.com/in/rima-aidah-1364722a8</p>
+                    <p><strong>Instagram:</strong> @rimaaidh_</p>
 
                 </div>
 
@@ -109,19 +94,60 @@
 
             <section id="pengalaman">
 
-                <h2>🚀 Pengalaman</h2>
+                <h2>Pengalaman</h2>
 
-                <div class="card" contenteditable="true" id="experience">
+                <div contenteditable="true" id="experience">
 
-                    <h3>Ketua Divisi Akademik — HIMA Teknik Informatika</h3>
+                    <article>
 
-                    <small>Jan 2024 - Sekarang</small>
+                        <h3>Ketua Divisi Akademik — HIMA Teknik Informatika</h3>
 
-                    <ul>
-                        <li>Mengelola kegiatan akademik mahasiswa.</li>
-                        <li>Membuat program kerja akademik.</li>
-                        <li>Berkoordinasi dengan anggota organisasi.</li>
-                    </ul>
+                        <p><strong>Periode:</strong> Jan 2024 – Sekarang</p>
+
+                        <ul>
+                            <li>Mengkoordinasi program kerja akademik.</li>
+                            <li>Mengelola komunikasi antaranggota tim.</li>
+                            <li>Merancang kegiatan berbasis akademik.</li>
+                        </ul>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Anggota Divisi Akademik — BEM Fakultas Teknologi Informasi</h3>
+
+                        <p><strong>Periode:</strong> Des 2023 – Des 2024</p>
+
+                        <ul>
+                            <li>Menyusun agenda kerja divisi.</li>
+                            <li>Berkolaborasi dengan dosen dan pihak fakultas.</li>
+                            <li>Menjadi penanggung jawab kegiatan akademik.</li>
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <section id="pendidikan">
+
+                <h2>Pendidikan</h2>
+
+                <div contenteditable="true" id="education">
+
+                    <p>
+                        <strong>S1 — Teknik Informatika</strong><br>
+                        Universitas Bale Bandung (UNIBBA), 2023 – Sekarang<br>
+                        IPK: 3.71/4.00
+                    </p>
+
+                    <br>
+
+                    <p>
+                        <strong>SMA — Jurusan IPA</strong><br>
+                        SMA Negeri 1 Bandung, 2020 – 2023
+                    </p>
 
                 </div>
 
@@ -129,17 +155,18 @@
 
             <section id="keterampilan">
 
-                <h2>🔥 Keterampilan</h2>
+                <h2>Keterampilan</h2>
 
                 <div class="skills" contenteditable="true" id="skills">
 
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
                     <span>Python</span>
+                    <span>C++</span>
+                    <span>HTML</span>
+                    <span>SQL</span>
+                    <span>Adobe Photoshop</span>
+                    <span>Adobe Illustrator</span>
                     <span>MySQL</span>
-                    <span>UI/UX</span>
-                    <span>Git</span>
+                    <span>PostgreSQL</span>
                     <span>Linux</span>
 
                 </div>
@@ -148,23 +175,24 @@
 
         </main>
 
-        <button id="saveBtn">
-            💾 Simpan & Download CV
-        </button>
-
     </div>
+
+    <button id="saveBtn">
+        💾 Simpan & Download CV
+    </button>
 
     <script>
 
         function saveData() {
 
             const fields = [
-                'cvTitle',
+                'name',
                 'title',
-                'contactInfo',
+                'contact',
                 'summary',
                 'personalData',
                 'experience',
+                'education',
                 'skills'
             ];
 
@@ -210,9 +238,7 @@
 
             button.style.display = "none";
 
-            const cv = document.querySelector("#cv");
-
-            html2canvas(cv, {
+            html2canvas(document.querySelector("#cv"), {
 
                 backgroundColor: null,
                 useCORS: true,
@@ -222,46 +248,25 @@
 
                 button.style.display = "block";
 
-                const finalCanvas = document.createElement("canvas");
-
-                const ctx = finalCanvas.getContext("2d");
-
-                finalCanvas.width = canvas.width;
-                finalCanvas.height = canvas.height;
-
-                const gradient = ctx.createLinearGradient(
-                    0,
-                    0,
-                    finalCanvas.width,
-                    finalCanvas.height
-                );
-
-                gradient.addColorStop(0, "#0f172a");
-                gradient.addColorStop(0.5, "#1e3a8a");
-                gradient.addColorStop(1, "#2563eb");
-
-                ctx.fillStyle = gradient;
-
-                ctx.fillRect(
-                    0,
-                    0,
-                    finalCanvas.width,
-                    finalCanvas.height
-                );
-
-                ctx.drawImage(canvas, 0, 0);
-
                 const link = document.createElement("a");
 
                 link.download = "CV-Rima-Aidah.png";
 
-                link.href = finalCanvas.toDataURL("image/png");
+                link.href = canvas.toDataURL("image/png");
 
                 link.click();
 
             });
 
         }
+
+        document
+            .querySelector('.photo-box')
+            .addEventListener('click', function(){
+
+                document.getElementById('imageInput').click();
+
+            });
 
         document
             .getElementById('imageInput')
@@ -281,13 +286,6 @@
 
                     reader.readAsDataURL(file);
                 }
-            });
-
-        document
-            .querySelector('.image-box')
-            .addEventListener('click', function(){
-
-                document.getElementById('imageInput').click();
 
             });
 
